@@ -1,0 +1,18 @@
+
+# In Component
+
+```
+import {mapState} from "vuex";
+import {mapActions} from "vuex";
+
+mounted() {
+   this.setWeather(this.location)
+  },  
+computed: {
+    ...mapState(["weather"])
+  },
+methods: {
+    ...mapActions(["setWeather"])
+  }
+
+```
