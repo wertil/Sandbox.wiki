@@ -16,3 +16,5 @@ methods: {
   }
 
 ```
+
+or instead of mapAction: `this.$store.dispatch("setWeather", this.location)`
