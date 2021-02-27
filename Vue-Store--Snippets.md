@@ -12,6 +12,7 @@ computed: {
     ...mapState(["weather"])
     ...mapState("hotels", ["filters"]), // same as:
     ...mapState({ filters: state => state.hotels.filters}),
+    ...mapGetters(["getterName"]) // don't need module names
   },
 methods: {
     ...mapActions(["setWeather"])
