@@ -10,6 +10,8 @@ mounted() {
   },  
 computed: {
     ...mapState(["weather"])
+    ...mapState("hotels", ["filters"]), // same as:
+    ...mapState({ filters: state => state.hotels.filters}),
   },
 methods: {
     ...mapActions(["setWeather"])
