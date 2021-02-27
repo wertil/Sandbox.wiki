@@ -12,7 +12,8 @@ computed: {
     ...mapState(["weather"])
     ...mapState("hotels", ["filters"]), // same as:
     ...mapState({ filters: state => state.hotels.filters}),
-    ...mapGetters(["getterName"]) // only need module name if namespaced
+    ...mapGetters(["getterName"]) // getters only need module name if namespaced
+    ...mapGetters({getterName: "module/getterName"}) // namespaced
   },
 methods: {
     ...mapActions(["setWeather"])
