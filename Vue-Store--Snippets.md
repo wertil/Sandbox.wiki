@@ -18,7 +18,9 @@ computed: {
     ...mapGetters("module", ["getterName"]), // same as:
   },
 methods: {
-    ...mapActions(["setWeather"])
+    ...mapActions(["setWeather"]),
+    ...mapActions({ actionName: "module/actionName", actionName2: "module/actionName2" }),
+    ...mapActions("module, ["setWeather"]),
   }
 
 ```
