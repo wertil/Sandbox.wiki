@@ -1,4 +1,8 @@
 add typescript to an existing project: `` vue add typescript ``
+- use babel: yes
+- convert js to ts: yes
+- allow js to be compiled: no
+- skip type checking of all declaration files: yes
 
 ```
 //start watcher:  tsc app.ts -w
