@@ -1,3 +1,5 @@
+add typescript to an existing project: `` vue add typescript ``
+
 ```
 //start watcher:  tsc app.ts -w
 
