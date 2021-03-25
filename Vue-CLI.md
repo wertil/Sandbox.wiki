@@ -7,3 +7,4 @@ if browser detects ES6 it will use modern bundle, otherwise uses legcy bundle
 
 # locally test build
 install local server ``npm i -D http-server``  (-D shorthand for --save-dev)
+add this script to package.json: ``"start": "http-server dist``
